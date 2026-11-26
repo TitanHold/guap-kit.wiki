@@ -4,7 +4,7 @@
 
 ```mermaid
 flowchart LR
-    TABLE["guap-table<br/>TableProvider, ColumnDef, Row, CellValue,<br/>GetNirQuery, TableTextCompare"]
+    TABLE["guap-table<br/>TableProvider, ColumnDef, Row, CellValue,<br/>GuapQuery, TableTextCompare"]
     EXPORT["guap-export<br/>7-Format Serializer, Formula Sanitizer,<br/>CSP HTML, CustodyManifest (SHA-256/512)"]
     WIN32["guap-gui-win32<br/>Win32GridState + Virtual LVS_OWNERDATA Host<br/>(DWM/UxTheme Dark Mode, Hex Pane)"]
     ICED["guap-gui-iced<br/>Iced 0.14 IcedDataGrid,<br/>Detail JSON & Hex Inspector"]
@@ -27,7 +27,7 @@ Four of the five crates enforce `#![forbid(unsafe_code)]` at crate root, isolati
 
 | Crate | Policy | Primary Responsibilities |
 | :--- | :---: | :--- |
-| **`guap-table`** | `#![forbid(unsafe_code)]` | Normalized tabular schema, `CellValue` variants, `GetNirQuery` AST parser/evaluator, sorting, pagination, `TableTextCompare`. |
+| **`guap-table`** | `#![forbid(unsafe_code)]` | Normalized tabular schema, `CellValue` variants, `GuapQuery` AST parser/evaluator, sorting, pagination, `TableTextCompare`. |
 | **`guap-export`** | `#![forbid(unsafe_code)]` | RFC-4180 CSV/TSV (formula-neutralized), JSON/JSONL, air-gapped CSP HTML / HTML-vertical, pipe-escaped Markdown, and binary Merkle `CustodyManifest`. |
 | **`guap-gui-iced`** | `#![forbid(unsafe_code)]` | Pure-Rust cross-platform `iced 0.14` (`wgpu` + `tiny-skia`) `IcedDataGrid` widget, filter bar, sortable headers, and detail JSON / hex dump panes. |
 | **`guap-mcp`** | `#![forbid(unsafe_code)]` | Standalone JSON-RPC 2.0 `stdio` MCP server loop (`initialize`, `ping`, `notifications/initialized`, `tools/list`, `tools/call`), `PolicyMode`, and schema injection. |

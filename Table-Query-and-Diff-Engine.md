@@ -12,9 +12,9 @@
 
 ---
 
-## 2. `GetNirQuery` Filter, Sort, Projection & Pagination Engine
+## 2. `GuapQuery` Filter, Sort, Projection & Pagination Engine
 
-`GetNirQuery` provides uniform CLI `--filter`, `--sort`, `--columns`, `--limit`, and `--offset` behavior across every suite:
+`GuapQuery` provides uniform CLI `--filter`, `--sort`, `--columns`, `--limit`, and `--offset` behavior across every suite:
 
 - **Comparison Operators**: `==`, `!=`, `<`, `<=`, `>`, `>=`, case-insensitive `contains`, and regex `~`.
 - **Boolean Logic & Safety Bounds**: Combines clauses with `AND`, `OR`, `NOT` and parenthesized grouping while enforcing recursion/nesting caps against adversarial expressions and preserving exact integer precision above $2^{53}$ (`u64`/`i64` comparisons do not truncate to `f64`).
