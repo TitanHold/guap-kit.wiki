@@ -4,7 +4,7 @@ Welcome to the official documentation hub for **`guap-kit`** — the shared pure
 
 - **Repository:** <https://github.com/adpaolucci/guap-kit>
 - **Ecosystem Hub:** <https://guap.ca>
-- **Rust Edition & MSRV:** Rust `2024 Edition`, requires Rust `1.88+`, workspace resolver `2`
+- **Rust Edition & MSRV:** Rust `2024 Edition`, requires Rust `1.89+`, workspace resolver `2`
 - **License:** Apache-2.0
 
 ---

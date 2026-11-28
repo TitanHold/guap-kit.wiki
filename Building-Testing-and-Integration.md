@@ -19,7 +19,7 @@ Keep sibling repositories checked out under a shared parent directory (`GUAP/gua
 
 ## 2. Building & Verification Commands
 
-Requires **Rust `1.88+`** (`edition = "2024"`):
+Requires **Rust `1.89+`** (`edition = "2024"`):
 
 ```powershell
 # Formatting & workspace type-check (offline)
@@ -34,3 +34,11 @@ cargo test -p guap-gui-win32 --no-default-features --lib --offline
 # Zero-warning lint gate
 cargo clippy --workspace --all-targets --offline -- -D warnings
 ```
+
+---
+
+## 3. GitHub Actions CI, CodeQL & Policy G10 Releases
+
+- **`.github/workflows/ci.yml`**: Cross-platform CI (`ubuntu-latest`, `windows-latest`, `macos-latest`) running `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace` (Linux/macOS exclude native Win32 host; `guap-gui-win32 --no-default-features --lib` tested headlessly), and `cargo-deny` (`advisories bans licenses sources`).
+- **`.github/workflows/codeql.yml`**: Automated GitHub CodeQL static security scanning covering Rust source code and GitHub Actions workflows on pushes, pull requests, and weekly schedules.
+- **`.github/workflows/release.yml`**: Follows **GUAP Policy G10** (`YYYY.MM.DD-<h4 >` UTC date + 4-character lowercase commit SHA Git tags; Cargo SemVer `YYYY.M.D+<h4 >`) with protected `release-approval` environments and verifiable checksums/SBOMs.
