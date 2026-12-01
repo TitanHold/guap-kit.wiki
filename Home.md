@@ -1,5 +1,8 @@
 # `guap-kit` Project Wiki
 
+> [!WARNING]
+> **Status: Active Development — Not Ready for Public Use.** GUAP and `guap-kit` are currently under active development; APIs, CLI flags, profiles, and packaging formats are subject to change and are not yet ready for production or public use.
+
 Welcome to the official documentation hub for **`guap-kit`** — the shared pure-Rust foundation powering the GUAP `*2rust` suites (`forensics2rust`, `chrome2rust`, `mail2rust`, `android2rust`, `winctl2rust`, `net2rust`, `sys2rust`, and `fs2rust`).
 
 - **Repository:** <https://github.com/adpaolucci/guap-kit>
@@ -27,3 +30,12 @@ Welcome to the official documentation hub for **`guap-kit`** — the shared pure
 - **[MCP Protocol & Policy Gates (`guap-mcp`)](MCP-Protocol-and-Policy-Gates)** — `2024-11-05` `stdio` loop, `PolicyMode::ReadOnlyOnly` enforcement, and JSON-RPC error codes.
 - **[Building, Testing & Integration](Building-Testing-and-Integration)** — Sibling path wiring in `*2rust` workspaces, feature flags (`native-host` vs `--no-default-features`), and test commands.
 - **[Security & Stability](Security-and-Stability)** — `#![forbid(unsafe_code)]` core invariants, precision/nesting limits, formula safety, and fail-closed defaults.
+
+---
+
+## Roadmap (Planned)
+
+See the [GUAP Ecosystem Roadmap](https://github.com/adpaolucci/guap/blob/main/ROADMAP.md) for full details on planned Dual-Mode (`live-host` + `usb-forensics`) primitives in `guap-kit`:
+- `TargetMode` (`live-host` | `offline-artifact` | `dual`) schema extensions and UI indicators across `guap-table`, `guap-gui-win32`, and `guap-gui-iced`.
+- Hard-locked `PolicyMode::ReadOnlyOnly` (`-32003`) gating in `guap-mcp` for `usb-forensics` execution.
+- Dual SHA-256 + SHA-512 Merkle `CustodyManifest` chaining (`guap-export`) linking pre-boot baselines to post-boot USB triage outputs.
