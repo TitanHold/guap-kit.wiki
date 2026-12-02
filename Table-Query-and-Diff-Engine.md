@@ -29,3 +29,12 @@ Used by suite `diff` / `data diff` commands (for example comparing two offline r
 - Compares baseline vs. target row sets keyed by primary columns.
 - Rejects duplicate keys deterministically before diffing so silent collisions cannot mask tampered records.
 - Classifies rows cleanly into **`Added`**, **`Removed`**, **`Modified`** (with per-column deltas), and **`Unchanged`**.
+
+---
+
+## 4. Shared Cockpit Shell & `SuiteWorkbenchHost` (`guap_table::shell`)
+
+`guap_table::shell` provides the headless 5-zone cockpit state machine (`GuapShellState`) and plug-in trait (`SuiteWorkbenchHost`) consumed by `guap-gui-win32`, `guap-gui-iced`, and flagship `GuapFlagshipHost`:
+
+- **Policy & Forensic Posture**: `UiPolicyPosture` (`ReadOnlyOnly`, `DryRunOnly`, `AllowMutating`), `TargetEnvironment` (`LiveHost`, `OfflineArtifact`, `UsbForensics`, `ConnectedDevice`), and `ForensicCaseLock` (`effective_policy()` forces `ReadOnlyOnly` when locked or in `UsbForensics` mode).
+- **Approval Card Lifecycle Hooks**: `SuiteWorkbenchHost::stage_mutating_action()`, `approve_mutating_card(&self, card_id, actor)`, and `undo_executed_card(&self, card_id, actor)` drive `GuapShellAction::ApproveCard` and `GuapShellAction::UndoExecutedCard` across both Win32 and Iced cockpits.

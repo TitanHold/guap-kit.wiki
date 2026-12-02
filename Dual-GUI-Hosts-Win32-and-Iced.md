@@ -19,3 +19,13 @@ Every GUAP suite provides both an ultra-light native Windows Win32 interface and
 
 - **Cross-Platform Parity**: Compiles identically on **Windows, Linux, and macOS**, using GPU hardware acceleration (`wgpu`) when available and falling back seamlessly to `tiny-skia` CPU software rasterization.
 - **`IcedDataGrid`**: Paginated, filterable, sortable table grid with row selection, dark/light themes, export dialog wiring (`guap-export`), and an interactive detail JSON / raw hex inspector pane.
+
+---
+
+## 3. Unified 5-Zone Cockpit & Approval / Undo Hooks (`guap_table::shell`)
+
+Both `guap-gui-win32` and `guap-gui-iced` embed the shared 5-zone cockpit state machine (`GuapShellState`) backed by the `SuiteWorkbenchHost` trait (`guap-table::shell`):
+
+- **`SuiteWorkbenchHost::approve_mutating_card(&self, card_id: &str, actor: &str)`**: Optional host hook (returns `Option<Result<ApprovalCardViewModel, String>>`) invoked when an operator triggers `GuapShellAction::ApproveCard` in the AI/Approval Drawer.
+- **`SuiteWorkbenchHost::undo_executed_card(&self, card_id: &str, actor: &str)`**: Optional host hook invoked when an operator triggers `GuapShellAction::UndoExecutedCard` on an `Executed { can_undo: true, .. }` Approval Card.
+- **Cockpit Guardrails**: Both `guap-gui-win32` (`"win32-operator"`) and `guap-gui-iced` (`"iced-operator"`) enforce `effective_policy()` (`ReadOnlyOnly` / `ForensicCaseLock` / `TargetEnvironment::UsbForensics` block execution with `-32003 SAFETY REFUSAL`), validate `RollbackContract::IrreversibleConfirmToken` typed confirmations, and map host execution results directly onto `ApprovalCardViewModel` state (`Pending`, `Executed`, `RolledBack`, `RefusedReadOnlyLock`).

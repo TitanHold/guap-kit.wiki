@@ -3,10 +3,10 @@
 > [!WARNING]
 > **Status: Active Development — Not Ready for Public Use.** GUAP and `guap-kit` are currently under active development; APIs, CLI flags, profiles, and packaging formats are subject to change and are not yet ready for production or public use.
 
-Welcome to the official documentation hub for **`guap-kit`** — the shared pure-Rust foundation powering the GUAP `*2rust` suites (`forensics2rust`, `chrome2rust`, `mail2rust`, `android2rust`, `winctl2rust`, `net2rust`, `sys2rust`, and `fs2rust`).
+Welcome to the official documentation hub for **`guap-kit`** — the shared pure-Rust foundation powering the GUAP `*2rust` suites (`forensics2rust`, `chrome2rust`, `mail2rust`, `android2rust`, `winctl2rust`, `net2rust`, `sys2rust`, `fs2rust`, and `robocopy2rust`).
 
 - **Repository:** <https://github.com/adpaolucci/guap-kit>
-- **Ecosystem Hub:** <https://guap.ca>
+- **Ecosystem Hub:** <https://guap.ca/guap-kit/>
 - **Rust Edition & MSRV:** Rust `2024 Edition`, requires Rust `1.89+`, workspace resolver `2`
 - **License:** Apache-2.0
 
@@ -14,10 +14,10 @@ Welcome to the official documentation hub for **`guap-kit`** — the shared pure
 
 ## Core Design Goals
 
-1. **Single Tabular Model Across 200+ Tools:** Every downstream domain tool implements `TableProvider` once via `guap-table`, automatically gaining `GuapQuery` filtering, multi-column sorting, column projection, pagination, and `TableTextCompare` diffing.
+1. **Single Tabular Model & Cockpit Shell (`guap-table`):** Every downstream domain tool implements `TableProvider` once via `guap-table`, automatically gaining `GuapQuery` filtering, multi-column sorting, column projection, pagination, `TableTextCompare` diffing, and shared `SuiteWorkbenchHost` cockpit lifecycle hooks (`approve_mutating_card()`, `undo_executed_card()`).
 2. **Evidence-Safe Deterministic Exports (`guap-export`):** Emit `csv`, `tsv`, `json`, `jsonl`, `html`, `html-vertical`, and `markdown` with automatic CSV/TSV formula-injection neutralization (`=`, `+`, `-`, `@`, `\t`, `\r`), strict offline HTML Content-Security-Policy headers, and dual SHA-256 + SHA-512 binary Merkle `CustodyManifest` generation.
-3. **Dual Native GUIs Without Electron or WebView2:** Share virtualized `SysListView32` (`guap-gui-win32` via `winsafe`, zero-GPU / RDP-safe) and cross-platform `IcedDataGrid` (`guap-gui-iced` via `iced 0.14` + `tiny-skia` software fallback) hosts.
-4. **Fail-Closed AI Automation (`guap-mcp`):** Expose both read-only providers and mutating `ActionCommand`s over JSON-RPC 2.0 `stdio` (`2024-11-05`) with `PolicyMode::ReadOnlyOnly` default enforcement (`-32003` SAFETY REFUSAL) and `confirm_destructive` / `dry_run` schema injection.
+3. **Dual Native GUIs Without Electron or WebView2:** Share virtualized `SysListView32` (`guap-gui-win32` via `winsafe`, zero-GPU / RDP-safe) and cross-platform `IcedDataGrid` (`guap-gui-iced` via `iced 0.14` + `tiny-skia` software fallback) hosts, including 5-zone cockpit Approval Card and 1-Click Undo execution.
+4. **Fail-Closed AI Automation & Compensating Rollback (`guap-mcp`):** Expose read-only providers and mutating `ActionCommand`s over JSON-RPC 2.0 `stdio` (`2024-11-05`) with `PolicyGate` (`-32003` `POLICY_DENIED` evaluated before `-32602` `INVALID_PARAMS`), pure-Rust `validate_against_schema` parameter enforcement, `RollbackSnapshot` / `RollbackStore` persistence, and vendor-namespaced `guap/rollback` execution (`capabilities.experimental.guapRollback = true`).
 
 ---
 
