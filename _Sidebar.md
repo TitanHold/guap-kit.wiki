@@ -13,7 +13,7 @@
 ---
 
 ### Project Links
-- [Main Repository](https://github.com/adpaolucci/guap-kit)
+- [Main Repository](https://github.com/TitanHold/guap-kit)
 - [GUAP Ecosystem (`guap.ca`)](https://guap.ca)
-- [Releases & Checksums](https://github.com/adpaolucci/guap-kit/releases)
-- [Security Advisories](https://github.com/adpaolucci/guap-kit/security)
+- [Releases & Checksums](https://github.com/TitanHold/guap-kit/releases)
+- [Security Advisories](https://github.com/TitanHold/guap-kit/security)

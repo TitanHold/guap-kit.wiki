@@ -5,7 +5,7 @@
 
 Welcome to the official documentation hub for **`guap-kit`** — the shared pure-Rust foundation powering the GUAP `*2rust` suites (`forensics2rust`, `chrome2rust`, `mail2rust`, `android2rust`, `winctl2rust`, `net2rust`, `sys2rust`, `fs2rust`, and `robocopy2rust`).
 
-- **Repository:** <https://github.com/adpaolucci/guap-kit>
+- **Repository:** <https://github.com/TitanHold/guap-kit>
 - **Ecosystem Hub:** <https://guap.ca/guap-kit/>
 - **Rust Edition & MSRV:** Rust `2024 Edition`, requires Rust `1.89+`, workspace resolver `2`
 - **License:** Apache-2.0
@@ -35,7 +35,7 @@ Welcome to the official documentation hub for **`guap-kit`** — the shared pure
 
 ## Roadmap (Planned)
 
-See the [GUAP Ecosystem Roadmap](https://github.com/adpaolucci/guap/blob/main/ROADMAP.md) for full details on planned Dual-Mode (`live-host` + `usb-forensics`) primitives in `guap-kit`:
+See the [GUAP Ecosystem Roadmap](https://github.com/TitanHold/guap/blob/main/ROADMAP.md) for full details on planned Dual-Mode (`live-host` + `usb-forensics`) primitives in `guap-kit`:
 - `TargetMode` (`live-host` | `offline-artifact` | `dual`) schema extensions and UI indicators across `guap-table`, `guap-gui-win32`, and `guap-gui-iced`.
 - Hard-locked `PolicyMode::ReadOnlyOnly` (`-32003`) gating in `guap-mcp` for `usb-forensics` execution.
 - Dual SHA-256 + SHA-512 Merkle `CustodyManifest` chaining (`guap-export`) linking pre-boot baselines to post-boot USB triage outputs.

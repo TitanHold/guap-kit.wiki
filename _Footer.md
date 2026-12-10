@@ -1,1 +1,1 @@
-**guap-kit** (`v0.1.0`) • GUAP Ecosystem (`guap.ca`) • 5 Crates • Rust 2024 Edition (`1.89+`) • Apache-2.0 License • [Repository](https://github.com/adpaolucci/guap-kit) • [Security Policy](https://github.com/adpaolucci/guap-kit/blob/main/SECURITY.md)
+**guap-kit** (`v0.1.0`) • GUAP Ecosystem (`guap.ca`) • 5 Crates • Rust 2024 Edition (`1.89+`) • Apache-2.0 License • [Repository](https://github.com/TitanHold/guap-kit) • [Security Policy](https://github.com/TitanHold/guap-kit/blob/main/SECURITY.md)
