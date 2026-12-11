@@ -11,6 +11,7 @@ guap-export = { path = "../guap-kit/crates/guap-export" }
 guap-gui-win32 = { path = "../guap-kit/crates/guap-gui-win32" } # or default-features = false in non-GUI/test crates
 guap-gui-iced = { path = "../guap-kit/crates/guap-gui-iced" }
 guap-mcp = { path = "../guap-kit/crates/guap-mcp" }
+guap-volume = { path = "../guap-kit/crates/guap-volume" } # used by guap-runbooks for evidence-root probes
 ```
 
 Keep sibling repositories checked out under a shared parent directory (`GUAP/guap-kit`, `GUAP/forensics2rust`, `GUAP/net2rust`, etc.) so `cargo` resolves paths without network access.
