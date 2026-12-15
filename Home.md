@@ -11,6 +11,8 @@ Welcome to the official documentation hub for **`guap-kit`** — the shared pure
 - **Rust Edition & MSRV:** Rust `2024 Edition`, requires Rust `1.89+`, workspace resolver `2`
 - **License:** Apache-2.0
 
+> **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
+
 ---
 
 ## Core Design Goals
@@ -19,7 +21,7 @@ Welcome to the official documentation hub for **`guap-kit`** — the shared pure
 2. **Evidence-Safe Deterministic Exports (`guap-export`):** Emit `csv`, `tsv`, `json`, `jsonl`, `html`, `html-vertical`, and `markdown` with automatic CSV/TSV formula-injection neutralization (`=`, `+`, `-`, `@`, `\t`, `\r`), strict offline HTML Content-Security-Policy headers, and dual SHA-256 + SHA-512 binary Merkle `CustodyManifest` generation.
 3. **Dual Native GUIs Without Electron or WebView2:** Share virtualized `SysListView32` (`guap-gui-win32` via `winsafe`, zero-GPU / RDP-safe) and cross-platform `IcedDataGrid` (`guap-gui-iced` via `iced 0.14` + `tiny-skia` software fallback) hosts, including 5-zone cockpit Approval Card and 1-Click Undo execution.
 4. **Fail-Closed AI Automation & Compensating Rollback (`guap-mcp`):** Expose read-only providers and mutating `ActionCommand`s over JSON-RPC 2.0 `stdio` (`2024-11-05`) with `PolicyGate` (`-32003` `POLICY_DENIED` evaluated before `-32602` `INVALID_PARAMS`), pure-Rust `validate_against_schema` parameter enforcement, `RollbackSnapshot` / `RollbackStore` persistence, and vendor-namespaced `guap/rollback` execution (`capabilities.experimental.guapRollback = true`).
-5. **Cross-OS Forensic Volume & Write-Protection Probes (`guap-volume`):** Fail-closed read-only evidence-root verification (`ro,noatime,nodev,noexec,nosuid` via `/proc/mounts` on Linux and `statfs(2)` on macOS; `FILE_READ_ONLY_VOLUME` + `IOCTL_DISK_IS_WRITABLE` `ERROR_WRITE_PROTECT` on Windows).
+5. **Cross-OS Forensic Volume & Write-Protection Probes (`guap-volume`):** Fail-closed read-only evidence-root verification (`ro,noatime,nodev,noexec,nosuid` via `/proc/mounts` on Linux `FILE_READ_ONLY_VOLUME` + `IOCTL_DISK_IS_WRITABLE` `ERROR_WRITE_PROTECT` on Windows).
 
 ---
 

@@ -17,7 +17,7 @@ Every GUAP suite provides both an ultra-light native Windows Win32 interface and
 
 ## 2. `guap-gui-iced` (`#![forbid(unsafe_code)]`, `iced 0.14`)
 
-- **Cross-Platform Parity**: Compiles identically on **Windows, Linux, and macOS**, using GPU hardware acceleration (`wgpu`) when available and falling back seamlessly to `tiny-skia` CPU software rasterization.
+- **Cross-Platform Parity**: Compiles identically on **Windows and Linux**, using GPU hardware acceleration (`wgpu`) when available and falling back seamlessly to `tiny-skia` CPU software rasterization.
 - **`IcedDataGrid`**: Paginated, filterable, sortable table grid with row selection, dark/light themes, export dialog wiring (`guap-export`), and an interactive detail JSON / raw hex inspector pane.
 
 ---
