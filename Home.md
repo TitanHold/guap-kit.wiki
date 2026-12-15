@@ -1,6 +1,7 @@
 # `guap-kit` Project Wiki
 
 > [!WARNING]
+> [!WARNING]
 > **Status: Active Development — Not Ready for Public Use.** GUAP and `guap-kit` are currently under active development; APIs, CLI flags, profiles, and packaging formats are subject to change and are not yet ready for production or public use.
 
 Welcome to the official documentation hub for **`guap-kit`** — the shared pure-Rust foundation powering the GUAP `*2rust` suites (`forensics2rust`, `chrome2rust`, `mail2rust`, `android2rust`, `winctl2rust`, `net2rust`, `sys2rust`, `fs2rust`, and `robocopy2rust`).
