@@ -13,6 +13,12 @@ Welcome to the official documentation hub for **`guap-kit`** — the shared pure
 
 > **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.
 
+<!-- GUAP-ALPHA-START -->
+## v1 Alpha Pre-Release
+
+- **Initial v1 Alpha Release (`2026.12.15-7899`)**: [GUAP-Kit v1 Alpha (2026.12.15-7899)](https://github.com/TitanHold/guap-kit/releases/tag/2026.12.15-7899) *(Windows `x86_64` and Linux `x86_64`; macOS not currently supported)*.
+<!-- GUAP-ALPHA-END -->
+
 ---
 
 ## Core Design Goals
