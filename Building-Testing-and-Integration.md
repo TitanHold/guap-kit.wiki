@@ -44,4 +44,4 @@ cargo clippy --workspace --all-targets --offline -- -D warnings
 
 - **`.github/workflows/ci.yml`**: Cross-platform CI (`ubuntu-latest`, `windows-latest`) running `cargo fmt --check`, `cargo clippy -- -D warnings`, `cargo test --workspace` (Linux exclude native Win32 host; `guap-gui-win32 --no-default-features --lib` tested headlessly), and `cargo-deny` (`advisories bans licenses sources`).
 - **`.github/workflows/codeql.yml`**: Automated GitHub CodeQL static security scanning covering Rust source code and GitHub Actions workflows on pushes, pull requests, and weekly schedules.
-- **`.github/workflows/release.yml`**: Follows **GUAP Policy G10** (`YYYY.MM.DD-<h4 >` UTC date + 4-character lowercase commit SHA Git tags; Cargo SemVer `YYYY.M.D+<h4 >`) with protected `release-approval` environments and verifiable checksums/SBOMs.
+- **`.github/workflows/release.yml`**: Follows **GUAP Policy G10** (`YYYY.MM.DD-<h4>` UTC date + 4-character lowercase commit SHA Git tags; Cargo SemVer `YYYY.M.D+<h4>`) with protected `release-approval` environments and verifiable checksums/SBOMs.
