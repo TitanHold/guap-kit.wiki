@@ -1,6 +1,6 @@
 # Workspace Architecture (`guap-kit`)
 
-`guap-kit` is structured as a clean **6-crate Cargo workspace** (`edition = "2024"`, MSRV `1.89`, resolver `2`), referenced as sibling workspace dependencies across `guap` and the downstream `*2rust` suites and verified end-to-end by `guap-e2e`.
+`guap-kit` is structured as a clean **6-crate Cargo workspace** (`edition = "2024"`, MSRV `1.92`, resolver `2`), referenced as sibling workspace dependencies across `guap` and the downstream `*2rust` suites and verified end-to-end by `guap-e2e`.
 
 ```mermaid
 flowchart LR

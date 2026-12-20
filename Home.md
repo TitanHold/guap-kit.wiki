@@ -8,7 +8,7 @@ Welcome to the official documentation hub for **`guap-kit`** — the shared pure
 
 - **Repository:** <https://github.com/TitanHold/guap-kit>
 - **Ecosystem Hub:** <https://guap.ca/guap-kit/>
-- **Rust Edition & MSRV:** Rust `2024 Edition`, requires Rust `1.89+`, workspace resolver `2`
+- **Rust Edition & MSRV:** Rust `2024 Edition`, requires Rust `1.92+`, workspace resolver `2`
 - **License:** Apache-2.0
 
 > **Platform Support:** Windows (`x86_64`) and Linux (`x86_64`). macOS is currently not supported for the time being.

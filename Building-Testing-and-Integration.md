@@ -22,7 +22,7 @@ Keep sibling repositories checked out under a shared parent directory (`GUAP/gua
 
 ## 2. Building & Verification Commands
 
-Requires **Rust `1.89+`** (`edition = "2024"`):
+Requires **Rust `1.92+`** (`edition = "2024"`):
 
 ```powershell
 # Formatting & workspace type-check (offline)

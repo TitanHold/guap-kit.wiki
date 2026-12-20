@@ -1,1 +1,1 @@
-**guap-kit** (`v0.1.0`, Alpha) • [guap.ca](https://guap.ca/) • 6 Crates • Rust 2024 Edition (`1.89+`) • Apache-2.0 • [Repository](https://github.com/TitanHold/guap-kit) • [Security Policy](https://github.com/TitanHold/guap-kit/blob/main/SECURITY.md)
+**guap-kit** (`v0.1.0`, Alpha) • [guap.ca](https://guap.ca/) • 6 Crates • Rust 2024 Edition (`1.92+`) • Apache-2.0 • [Repository](https://github.com/TitanHold/guap-kit) • [Security Policy](https://github.com/TitanHold/guap-kit/blob/main/SECURITY.md)
